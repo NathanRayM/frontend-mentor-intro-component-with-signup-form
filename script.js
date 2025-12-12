@@ -30,11 +30,9 @@ function validateForm() {
     password: isPasswordValid,
   };
 }
-
+// Change Event For Email Placeholder
 email.addEventListener("change", () => {
   const isValid = validateForm()[email.id];
-
-  // Change Event For Email Placeholder
   if (!isValid) {
     email.placeholder = "email@example/com";
     email.classList.add("error-placeholder");
@@ -64,7 +62,6 @@ allInputs.forEach((input, index) => {
 form.addEventListener("submit", (e) => {
   e.preventDefault();
   const validationResults = validateForm();
-  let allValid = true;
 
   allInputs.forEach((input, index) => {
     if (!validationResults[input.id]) {
