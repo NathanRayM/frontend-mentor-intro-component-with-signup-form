@@ -70,7 +70,6 @@ form.addEventListener("submit", (e) => {
       errorMessage[index].style.display = "block";
       email.placeholder = "email@example/com";
       email.classList.add("error-placeholder");
-      allValid = false;
       input.setAttribute("aria-invalid", "true");
     } else {
       input.classList.remove("form__error");
